@@ -1,0 +1,337 @@
+[
+{
+"id": "title",
+"lines": [
+{
+"say": "Revision notes: triangle ka altitude, constructions, aur science mein gas exchange aur respiration."
+},
+{
+"say": "Part one, maths: altitude aur constructions."
+}
+]
+},
+{
+"id": "g1",
+"lines": [
+{
+"say": "Topic one: triangle ka altitude."
+},
+{
+"say": "Altitude kya hai? Triangle ke ek vertex se, saamne wali side par, perpendicular line segment. Perpendicular matlab 90 degree."
+},
+{
+"say": "Altitude, altitude: vertex se saamne wali side par, seedha, 90 degree par."
+},
+{
+"say": "Har triangle mein kitne altitudes hote hain? Teen, kyunki teen vertices hain. Figure mein teen altitudes: AD, BE aur CF."
+},
+{
+"say": "Yaad rakhna hai: altitude, vertex se saamne wali side par perpendicular. Har triangle mein teen altitudes."
+}
+]
+},
+{
+"id": "g2",
+"lines": [
+{
+"say": "Sawal ek: triangle ABC banao, jismein BC 5 cm, AB 6 cm aur CA 5 cm, aur A se BC par altitude banao."
+},
+{
+"say": "Step 1: ruler se BC draw karo, 5 cm."
+},
+{
+"say": "Step 2: compass 6 cm khol kar, B ko centre maan kar arc lagao. Phir compass 5 cm khol kar, C se arc lagao. Jahan dono arcs kaatein, woh point A hai. A ko B aur C se jodo."
+},
+{
+"say": "Ab altitude. Step 3: A ko centre maan kar ek arc lagao, jo BC ko do points par kaate. Inke naam P aur Q."
+},
+{
+"say": "Step 4: P aur Q ko centre maan kar, ek hi radius se, jo PQ ke aadhe se zyada ho, BC ke neeche do arcs lagao. Jahan woh kaatein, woh point R."
+},
+{
+"say": "Step 5: A ko R se jodo. Yeh line BC ko jahan kaatti hai, us point ka naam D. AD hi altitude hai. Check karo: angle ADB, 90 degree."
+},
+{
+"say": "Yaad rakhna hai: altitude ke liye vertex se arc, do points, unse neeche arcs, aur vertex ko kaatne wale point se jodo."
+}
+]
+},
+{
+"id": "g3",
+"lines": [
+{
+"say": "Sawal do: triangle TRY banao, jismein RY 4 cm, TR 7 cm, aur angle R 40 degree."
+},
+{
+"say": "Yahan do sides aur unke beech ka angle diya hai, yaani SAS. Angle R, RY aur RT ke beech hai."
+},
+{
+"say": "Step 1: RY draw karo, 4 cm."
+},
+{
+"say": "Step 2: protractor R par rakho, 40 degree mark karo, aur R se us direction mein line kheencho."
+},
+{
+"say": "Step 3: compass 7 cm khol kar, R se us line par arc lagao. Woh point T hai."
+},
+{
+"say": "Step 4: T ko Y se jodo. Triangle TRY taiyaar."
+}
+]
+},
+{
+"id": "g4",
+"lines": [
+{
+"say": "Sawal teen: base AC 5 cm lekar right angled triangle banao. Notebook mein A par 90 degree, aur doosre sire par 45 degree liya hai."
+},
+{
+"say": "Step 1: AC draw karo, 5 cm."
+},
+{
+"say": "Step 2: A par protractor se 90 degree banao, aur seedhi upar line kheencho. Right angle, 90 degree."
+},
+{
+"say": "Step 3: C par 45 degree banao, aur line upar ki taraf kheencho."
+},
+{
+"say": "Step 4: dono lines jahan milein, woh point B. Triangle ABC taiyaar."
+},
+{
+"say": "Ek mazedaar baat: 90 plus 45 plus 45, 180. Toh angle B bhi 45 degree. Do angles barabar, toh AB bhi 5 cm. Yeh isosceles right triangle hai."
+},
+{
+"say": "Yaad rakhna hai: SAS mein side, beech ka angle, side. Right triangle mein base, ek sire par 90 degree, doosre par diya hua angle."
+}
+]
+},
+{
+"id": "s1",
+"lines": [
+{
+"say": "Part two, science: gas exchange aur respiration."
+},
+{
+"say": "Gas exchange kaise hota hai? Breathing se taazi hawa ek khaas raaste se lungs mein jaati hai, aur alveoli ko bhar deti hai."
+},
+{
+"say": "Alveoli ki deewarein bahut patli hoti hain, aur unke chaaron taraf khoon wali bareek nalikayein hoti hain."
+},
+{
+"say": "Blood body se carbon dioxide laata hai, jo alveoli mein aakar hawa mein chhod di jaati hai."
+},
+{
+"say": "Usi samay, alveoli se oxygen blood mein jaati hai, aur blood use body ke har hisse tak le jaata hai. Oxygen andar, carbon dioxide bahar."
+},
+{
+"say": "Yaad rakhna hai: alveoli mein gas exchange. Oxygen alveoli se blood mein, carbon dioxide blood se alveoli mein."
+}
+]
+},
+{
+"id": "s2",
+"lines": [
+{
+"say": "Khana energy kaise deta hai? Sirf khana nahi, saans wali oxygen bhi chahiye."
+},
+{
+"say": "Body khane ko todkar ek simple cheez banati hai: glucose."
+},
+{
+"say": "Oxygen glucose ko todne mein madad karti hai, aur energy nikalti hai. Is process ko respiration kehte hain."
+},
+{
+"say": "Word equation: glucose plus oxygen se, carbon dioxide plus water plus energy. Ek baar aur: glucose plus oxygen, carbon dioxide plus water plus energy."
+},
+{
+"say": "Isi energy se hum chalte, daudte, khelte, aur sochte bhi hain."
+}
+]
+},
+{
+"id": "s3",
+"lines": [
+{
+"say": "Ab andar li hawa aur bahar chhodi hawa ka farq."
+},
+{
+"say": "Andar li gayi hawa mein lagbhag 21 percent oxygen, aur sirf 0.04 percent carbon dioxide hoti hai."
+},
+{
+"say": "Bahar chhodi hawa mein oxygen lagbhag 16 se 17 percent, aur carbon dioxide 4 se 5 percent."
+},
+{
+"say": "Iska matlab? Saari oxygen use nahi hoti. Body thodi si oxygen leti hai, aur carbon dioxide badh jaati hai."
+},
+{
+"say": "Yaad rakhna hai: andar 21 percent oxygen; bahar 16 se 17 percent oxygen, aur 4 se 5 percent carbon dioxide."
+}
+]
+},
+{
+"id": "s4",
+"lines": [
+{
+"say": "Breathing aur respiration mein farq."
+},
+{
+"say": "Breathing ek physical process hai: oxygen andar laana, aur carbon dioxide bahar nikaalna."
+},
+{
+"say": "Respiration ek chemical process hai, jo body ke andar hota hai: oxygen se khana todkar energy banana."
+},
+{
+"say": "Breathing physical, respiration chemical. Breathing physical, respiration chemical. Dono hi zinda rehne ke liye zaroori hain."
+}
+]
+},
+{
+"id": "s5",
+"lines": [
+{
+"say": "Circulatory system."
+},
+{
+"say": "Body mein nutrients, oxygen aur doosri cheezein le jaane ka ek khaas system hai, jise circulatory system kehte hain."
+},
+{
+"say": "Ismein heart, blood aur blood vessels aate hain. Heart blood ko blood vessels mein pump karta hai."
+},
+{
+"say": "Isse nutrients aur oxygen body ke har hisse tak pahunchte hain, aur waste products le jaaye jaate hain."
+}
+]
+},
+{
+"id": "s6",
+"lines": [
+{
+"say": "Science and society: smoking."
+},
+{
+"say": "Smoking sehat ke liye bahut nuksaandeh hai. Yeh lungs ko kharaab karta hai, aur lung cancer jaisi gambhir bimariyon ka khatra badhata hai."
+},
+{
+"say": "Isse lagaataar khaansi, aur baar-baar infections hote hain."
+},
+{
+"say": "Smoking doosron ko bhi nuksaan pahunchata hai. Jab smoke na karne wale log yeh dhuein wali hawa saans mein lete hain, use passive smoking kehte hain."
+},
+{
+"say": "Yeh bachchon, pregnant mahilaon aur buzurgon ke liye khaas khatarnaak hai. Isliye smoking se door raho; isse apni aur doosron ki sehat bachti hai."
+}
+]
+},
+{
+"id": "recap",
+"lines": [
+{
+"say": "Ek baar dobara dekhte hain: altitude vertex se saamne wali side par perpendicular; har triangle mein teen."
+},
+{
+"say": "Altitude construction: vertex se arc, do points, unse neeche arcs, aur jodo. SAS mein side, beech ka angle, side."
+},
+{
+"say": "Alveoli mein oxygen blood mein, carbon dioxide bahar. Glucose plus oxygen se carbon dioxide, water aur energy."
+},
+{
+"say": "Breathing physical, respiration chemical. Smoking aur passive smoking dono nuksaandeh."
+}
+]
+},
+{
+"id": "quiz",
+"lines": [
+{
+"say": "Ab chhota sa quiz. Sawal suno, ruko, khud jawab socho, phir answer suno."
+},
+{
+"say": "Sawal ek: altitude kya hai?"
+},
+{
+"say": "Vertex se saamne wali side par perpendicular. Perpendicular."
+},
+{
+"say": "Sawal do: ek triangle mein kitne altitudes?"
+},
+{
+"say": "Teen. Teen altitudes."
+},
+{
+"say": "Sawal teen: altitude aur side ke beech kitna angle?"
+},
+{
+"say": "90 degree. 90 degree."
+},
+{
+"say": "Sawal chaar: SAS mein angle kahan banta hai?"
+},
+{
+"say": "Do di gayi sides ke beech wale point par. Beech wale point par."
+},
+{
+"say": "Sawal paanch: right triangle mein ek angle 90, doosra 45; teesra?"
+},
+{
+"say": "45 degree. 45 degree."
+},
+{
+"say": "Sawal chhe: gas exchange kahan hota hai?"
+},
+{
+"say": "Alveoli mein. Alveoli."
+},
+{
+"say": "Sawal saat: respiration ka word equation?"
+},
+{
+"say": "Glucose plus oxygen, carbon dioxide plus water plus energy."
+},
+{
+"say": "Sawal aath: andar li hawa mein kitni oxygen?"
+},
+{
+"say": "Lagbhag 21 percent. 21 percent."
+},
+{
+"say": "Sawal nau: bahar chhodi hawa mein kitni carbon dioxide?"
+},
+{
+"say": "4 se 5 percent. 4 se 5 percent."
+},
+{
+"say": "Sawal das: breathing physical hai ya chemical?"
+},
+{
+"say": "Physical. Respiration chemical hai."
+},
+{
+"say": "Sawal gyarah: passive smoking kya hai?"
+},
+{
+"say": "Doosron ka dhuan saans mein lena. Passive smoking."
+}
+]
+},
+{
+"id": "check",
+"lines": [
+{
+"say": "Ab notebook ka check."
+},
+{
+"say": "Altitudes ke naam mein likha hai: AB, BE aur CF. AB to triangle ki side hai; figure mein A se niklne wala altitude AD hai. Sahi: AD, BE aur CF."
+},
+{
+"say": "Sawal teen mein base AC hai, par figure mein base ke siron par A aur B likha hai. Naam sawal ke hisaab se rakho: A aur C."
+},
+{
+"say": "Baaki constructions ke steps sahi hain. Shabaash!"
+}
+]
+},
+{
+"id": "end",
+"lines": []
+}
+]
