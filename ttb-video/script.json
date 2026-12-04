@@ -1,0 +1,654 @@
+[
+{
+"id": "intro",
+"lines": [
+{
+"say": "Third trimester bleeding: seven MCQs, step by step."
+},
+{
+"say": "For each question: read the stem, find the clues, understand the mechanism, pick the answer, and see why the others are wrong."
+}
+]
+},
+{
+"id": "q1",
+"lines": [
+{
+"say": "Question 1."
+},
+{
+"say": "A 31-year-old woman is 32 weeks pregnant. She woke up in a pool of bright red blood. She has no pain and no contractions. Her blood pressure is 118 by 74, and pulse is 88 per minute. The uterus is soft and not tender. The baby is in breech presentation. The fetal heart rate is 140 per minute."
+},
+{
+"say": "What is the most likely diagnosis?"
+},
+{
+"say": "The options are: placenta previa, placental abruption, vasa previa, and uterine rupture."
+},
+{
+"say": "They are asking for a name. Look at whether there is pain, and how the uterus feels."
+}
+]
+},
+{
+"id": "q1c",
+"lines": [
+{
+"say": "Now focus on the clues."
+},
+{
+"say": "32 weeks pregnant: third trimester bleeding."
+},
+{
+"say": "Bright red blood with no pain: painless bleeding."
+},
+{
+"say": "Uterus soft and not tender: the uterus is not irritated."
+},
+{
+"say": "Breech presentation: something low in the uterus stops the head from coming down."
+},
+{
+"say": "Fetal heart rate 140: the baby is well."
+},
+{
+"say": "Past history: she woke up bleeding. The bleeding started at rest, with no trigger."
+}
+]
+},
+{
+"id": "q1m",
+"lines": [
+{
+"say": "How does a soft uterus connect to painless bleeding?"
+},
+{
+"say": "The placenta lies over or near the cervix. As the lower uterus stretches, the placenta separates a little and bleeds. The blood comes out, so the uterus is not irritated."
+},
+{
+"say": "The organs involved are the placenta and the lower uterus. Abnormal presentation is also an important clue."
+},
+{
+"say": "The underlying mechanism is positional: the placenta is attached low, over the cervix."
+},
+{
+"say": "It leads to placenta previa. Painless bright red bleeding, a soft uterus, and often an abnormal presentation."
+}
+]
+},
+{
+"id": "q1a",
+"lines": [
+{
+"say": "So the correct answer is placenta previa. Placenta previa. The placenta is lying low, over or near the internal os."
+},
+{
+"say": "Placental abruption is wrong, because it is painful, the uterus is hard and tender, and the baby is often distressed. Here the uterus is soft and the baby is well."
+},
+{
+"say": "Vasa previa is wrong, because bleeding starts when the membranes break, and the baby quickly becomes distressed. Here there is no rupture and a normal fetal heart."
+},
+{
+"say": "Uterine rupture is wrong, because it happens in labour, usually with a previous scar, and causes severe pain and fetal distress. She has none of these."
+},
+{
+"say": "Remember: painless bright red bleeding, plus soft uterus, plus abnormal lie or high presenting part, equals placenta previa."
+}
+]
+},
+{
+"id": "q2",
+"lines": [
+{
+"say": "Question 2."
+},
+{
+"say": "A 27-year-old woman is 30 weeks pregnant. She comes with painless vaginal bleeding. She has not had any scan since 12 weeks. Her blood pressure is 120 by 75, and pulse is 90 per minute. The uterus is soft and not tender. The fetal heart rate is normal."
+},
+{
+"say": "What is the most appropriate next step?"
+},
+{
+"say": "The options are: ultrasound to find where the placenta is, digital vaginal examination, artificial rupture of membranes, and induction of labour."
+},
+{
+"say": "They are asking for an action. Think about what could make the bleeding worse."
+}
+]
+},
+{
+"id": "q2c",
+"lines": [
+{
+"say": "Now focus on the clues."
+},
+{
+"say": "30 weeks pregnant: preterm, the baby needs more time."
+},
+{
+"say": "Painless vaginal bleeding: placenta previa must be excluded."
+},
+{
+"say": "No scan since 12 weeks: the placenta position is not known."
+},
+{
+"say": "Normal blood pressure, pulse and fetal heart: mother and baby are stable."
+},
+{
+"say": "Past history: no anomaly scan. No one has checked where the placenta is."
+}
+]
+},
+{
+"id": "q2m",
+"lines": [
+{
+"say": "How does a finger in the cervix connect to danger?"
+},
+{
+"say": "If the placenta lies over the cervix, a finger can tear it. This can cause heavy, life-threatening bleeding."
+},
+{
+"say": "The organs involved are the placenta and the cervix. Unknown placental site is also an important clue."
+},
+{
+"say": "The underlying mechanism is positional: a low placenta is easily damaged from below."
+},
+{
+"say": "It leads to the rule: no digital exam until previa is excluded. Ultrasound comes first. A careful speculum exam is allowed."
+}
+]
+},
+{
+"id": "q2a",
+"lines": [
+{
+"say": "So the correct answer is ultrasound to find where the placenta is. Ultrasound first. A transvaginal scan is safe, to exclude placenta previa."
+},
+{
+"say": "Digital vaginal examination is wrong, because if the placenta covers the cervix, the finger can tear it and cause massive bleeding."
+},
+{
+"say": "Artificial rupture of membranes is wrong, because it starts labour at 30 weeks, and needs a vaginal exam first, which is unsafe before the scan."
+},
+{
+"say": "Induction of labour is wrong, because mother and baby are stable, and delivery at 30 weeks gives a very preterm baby without any need."
+},
+{
+"say": "Remember: bleeding in late pregnancy, no digital vaginal exam until ultrasound excludes placenta previa."
+}
+]
+},
+{
+"id": "q3",
+"lines": [
+{
+"say": "Question 3."
+},
+{
+"say": "A 34-year-old woman is 35 weeks pregnant. She has chronic hypertension and smokes. She has sudden, severe abdominal pain and dark red vaginal bleeding. Her blood pressure is 100 by 60, and pulse is 118 per minute. The uterus is hard, very tender, and contracting often. The fetal heart rate is 90 per minute."
+},
+{
+"say": "What is the most likely diagnosis?"
+},
+{
+"say": "The options are: placental abruption, placenta previa, preterm labour, and vasa previa."
+},
+{
+"say": "They are asking for a name. Look at the pain, and how the uterus feels."
+}
+]
+},
+{
+"id": "q3c",
+"lines": [
+{
+"say": "Now focus on the clues."
+},
+{
+"say": "Sudden, severe abdominal pain: painful bleeding."
+},
+{
+"say": "Dark red bleeding: old blood from behind the placenta."
+},
+{
+"say": "Hard, very tender, contracting often: the uterus is irritated by blood."
+},
+{
+"say": "Blood pressure 100 by 60, pulse 118: shock, more than the visible blood loss."
+},
+{
+"say": "Fetal heart rate 90: the baby is in distress."
+},
+{
+"say": "Past history: chronic hypertension and smoking. Both damage the placental vessels."
+}
+]
+},
+{
+"id": "q3m",
+"lines": [
+{
+"say": "How does hypertension connect to pain and a hard uterus?"
+},
+{
+"say": "Damaged vessels in the placental bed break. Blood collects behind the placenta, and goes into the uterine muscle. This makes the uterus hard and painful."
+},
+{
+"say": "The organs involved are the placenta and the uterine wall. Shock with little visible blood is also an important clue, because the blood is hidden behind the placenta."
+},
+{
+"say": "The underlying mechanism is vascular: bleeding behind the placenta separates it from the uterine wall."
+},
+{
+"say": "It leads to placental abruption. Painful bleeding, a hard tender uterus, and fetal distress."
+}
+]
+},
+{
+"id": "q3a",
+"lines": [
+{
+"say": "So the correct answer is placental abruption. Placental abruption. Early separation of a normally placed placenta."
+},
+{
+"say": "Placenta previa is wrong, because it is painless, the blood is bright red, and the uterus is soft."
+},
+{
+"say": "Preterm labour is wrong, because it gives regular contractions with little bleeding. It does not cause shock or a hard, tender uterus."
+},
+{
+"say": "Vasa previa is wrong, because it starts at membrane rupture, the mother stays stable, and only the baby loses blood. Here the mother is in shock."
+},
+{
+"say": "Remember: painful dark bleeding, plus a hard, woody, tender uterus, plus fetal distress, equals abruption. Risks: hypertension, smoking, cocaine and trauma."
+}
+]
+},
+{
+"id": "q4",
+"lines": [
+{
+"say": "Question 4."
+},
+{
+"say": "A 30-year-old woman is 36 weeks pregnant. She has had a large placental abruption. The baby has died. She is bleeding from her drip site and her gums. Her blood pressure is 95 by 60."
+},
+{
+"say": "Which test is most important to check now?"
+},
+{
+"say": "The options are: coagulation profile with fibrinogen, liver function tests, Kleihauer-Betke test, and serum electrolytes."
+},
+{
+"say": "They are asking for an investigation. Look at where she is bleeding from."
+}
+]
+},
+{
+"id": "q4c",
+"lines": [
+{
+"say": "Now focus on the clues."
+},
+{
+"say": "Large placental abruption: a big clot behind the placenta."
+},
+{
+"say": "The baby has died: a sign of a severe abruption."
+},
+{
+"say": "Bleeding from the drip site and gums: bleeding from many places. The blood is not clotting."
+},
+{
+"say": "Blood pressure 95 by 60: she is losing a lot of blood."
+},
+{
+"say": "Past history: abruption, the most common obstetric cause of D I C."
+}
+]
+},
+{
+"id": "q4m",
+"lines": [
+{
+"say": "How does an abruption connect to bleeding from the gums?"
+},
+{
+"say": "The damaged placenta releases tissue factor into the blood. This starts clotting everywhere, so clotting factors and platelets are used up. Then the blood cannot clot."
+},
+{
+"say": "The system involved is blood clotting. Bleeding from many sites is also an important clue."
+},
+{
+"say": "The underlying mechanism is consumptive: widespread clotting uses up fibrinogen and platelets."
+},
+{
+"say": "It leads to disseminated intravascular coagulation, D I C. Low fibrinogen, low platelets, long PT and APTT, and high D-dimer."
+}
+]
+},
+{
+"id": "q4a",
+"lines": [
+{
+"say": "So the correct answer is coagulation profile with fibrinogen. Coagulation profile with fibrinogen. PT, APTT, platelets and fibrinogen, to find and treat D I C."
+},
+{
+"say": "Liver function tests are wrong, because they do not explain bleeding from the gums and drip site, and do not guide what blood products to give."
+},
+{
+"say": "Kleihauer-Betke is wrong, because it measures fetal blood in the mother to decide the anti-D dose. It is useful later, not in this emergency."
+},
+{
+"say": "Serum electrolytes are wrong, because they do not show why the blood is not clotting."
+},
+{
+"say": "Remember: abruption, plus bleeding from drip sites or gums, equals D I C. Check fibrinogen; below 2 grams per litre is a warning. Replace blood products."
+}
+]
+},
+{
+"id": "q5",
+"lines": [
+{
+"say": "Question 5."
+},
+{
+"say": "A 25-year-old woman is 39 weeks pregnant and in labour. Her membranes break on their own. Straight away there is fresh vaginal bleeding of about 100 millilitres. She has no pain apart from contractions. Her blood pressure is 120 by 80, and pulse is 84 per minute. The fetal heart rate falls quickly to 70 per minute."
+},
+{
+"say": "What is the most appropriate management?"
+},
+{
+"say": "The options are: emergency caesarean section, continue labour and watch closely, blood transfusion for the mother, and oxytocin to speed up labour."
+},
+{
+"say": "They are asking for a plan. Look at who is losing blood: mother or baby."
+}
+]
+},
+{
+"id": "q5c",
+"lines": [
+{
+"say": "Now focus on the clues."
+},
+{
+"say": "Membranes break, then fresh bleeding: bleeding starts at membrane rupture."
+},
+{
+"say": "Blood pressure 120 by 80, pulse 84: the mother is stable."
+},
+{
+"say": "Fetal heart rate falls quickly to 70: the baby is in severe distress."
+},
+{
+"say": "Only 100 millilitres: small for the mother, but large for a baby."
+},
+{
+"say": "Past history: no pain apart from contractions. This is against abruption and rupture."
+}
+]
+},
+{
+"id": "q5m",
+"lines": [
+{
+"say": "How does a small bleed connect to severe fetal distress?"
+},
+{
+"say": "Fetal vessels run in the membranes over the cervix. When the membranes break, these vessels tear. The blood lost is the baby's blood."
+},
+{
+"say": "The organs involved are the fetal blood vessels. A stable mother with a distressed baby is also an important clue."
+},
+{
+"say": "The underlying mechanism is vascular: unprotected fetal vessels tear when the membranes rupture."
+},
+{
+"say": "It leads to vasa previa. Bleeding at membrane rupture, a stable mother, and rapid fetal bradycardia."
+}
+]
+},
+{
+"id": "q5a",
+"lines": [
+{
+"say": "So the correct answer is emergency caesarean section. Emergency caesarean section. Deliver the baby at once, before it bleeds to death."
+},
+{
+"say": "Continuing labour is wrong, because a baby has only about 250 to 300 millilitres of blood at term. It can die within minutes."
+},
+{
+"say": "Blood transfusion for the mother is wrong, because the mother is stable. The baby is the one bleeding."
+},
+{
+"say": "Oxytocin is wrong, because vaginal delivery is still too slow, and stronger contractions make fetal distress worse."
+},
+{
+"say": "Remember: bleeding at membrane rupture, plus stable mother, plus fetal bradycardia, equals vasa previa. Immediate caesarean."
+}
+]
+},
+{
+"id": "q6",
+"lines": [
+{
+"say": "Question 6."
+},
+{
+"say": "A 33-year-old woman is 40 weeks pregnant. She had a caesarean section 2 years ago, and is trying for a vaginal birth now. During strong labour she feels sudden, sharp abdominal pain. Her contractions stop. The baby's head, which was low in the pelvis, can no longer be felt on vaginal exam. Fetal parts are easy to feel through the abdomen. The fetal heart rate is 80 per minute."
+},
+{
+"say": "What is the most likely diagnosis?"
+},
+{
+"say": "The options are: uterine rupture, placental abruption, placenta previa, and obstructed labour."
+},
+{
+"say": "They are asking for a name. Look at the past surgery, and what happened to the baby's head."
+}
+]
+},
+{
+"id": "q6c",
+"lines": [
+{
+"say": "Now focus on the clues."
+},
+{
+"say": "Sudden, sharp abdominal pain: a tearing event."
+},
+{
+"say": "Contractions stop: the uterine muscle can no longer contract well."
+},
+{
+"say": "The head can no longer be felt: loss of station. The baby has moved up."
+},
+{
+"say": "Fetal parts easy to feel: the baby is outside the uterus, in the abdomen."
+},
+{
+"say": "Fetal heart rate 80: fetal distress, often the first sign."
+},
+{
+"say": "Past history: caesarean section 2 years ago. There is a scar on the uterus."
+}
+]
+},
+{
+"id": "q6m",
+"lines": [
+{
+"say": "How does an old caesarean scar connect to loss of station?"
+},
+{
+"say": "Labour stretches the weak scar until it tears. The baby slips through the tear into the abdomen, so the head goes up."
+},
+{
+"say": "The organ involved is the uterine wall. A previous uterine scar is also an important clue."
+},
+{
+"say": "The underlying mechanism is mechanical: the uterine scar tears under the force of labour."
+},
+{
+"say": "It leads to uterine rupture. A scarred uterus, sudden pain, loss of station, stopped contractions, and fetal distress."
+}
+]
+},
+{
+"id": "q6a",
+"lines": [
+{
+"say": "So the correct answer is uterine rupture. Uterine rupture. A full tear of the uterine wall, needing an emergency laparotomy."
+},
+{
+"say": "Placental abruption is wrong, because the uterus becomes hard and keeps contracting. The head does not go up, and fetal parts are not easy to feel."
+},
+{
+"say": "Placenta previa is wrong, because it causes painless bleeding, usually before labour. It does not cause sudden pain or loss of station."
+},
+{
+"say": "Obstructed labour is wrong, because the head stays stuck low in the pelvis, and contractions get stronger. Here the head has gone up and contractions have stopped."
+},
+{
+"say": "Remember: previous caesarean, plus sudden pain, plus loss of station, plus contractions stop, plus fetal bradycardia, equals uterine rupture. Emergency laparotomy."
+}
+]
+},
+{
+"id": "q7",
+"lines": [
+{
+"say": "Question 7."
+},
+{
+"say": "A 35-year-old woman is 20 weeks pregnant. She has had 3 caesarean sections. Her anomaly scan shows the placenta covering the internal os, lying under the old scar."
+},
+{
+"say": "What is the most important risk to look for?"
+},
+{
+"say": "The options are: placenta accreta spectrum, vasa previa, placental abruption, and cervical insufficiency."
+},
+{
+"say": "They are asking for a complication. Look at where the placenta lies, and the number of caesareans."
+}
+]
+},
+{
+"id": "q7c",
+"lines": [
+{
+"say": "Now focus on the clues."
+},
+{
+"say": "35 years old: an older mother, a mild risk."
+},
+{
+"say": "Covering the internal os: placenta previa."
+},
+{
+"say": "Under the old scar: the placenta lies on damaged tissue."
+},
+{
+"say": "Past history: 3 caesarean sections. The more scars, the higher the risk."
+}
+]
+},
+{
+"id": "q7m",
+"lines": [
+{
+"say": "How does a caesarean scar connect to the placenta?"
+},
+{
+"say": "The scar has no normal lining, the decidua. Without it, the placenta grows too deep into the uterine wall, and cannot separate after birth."
+},
+{
+"say": "The organs involved are the placenta and the uterine wall. Previa plus previous caesarean is also an important clue."
+},
+{
+"say": "The underlying mechanism is invasive: the placenta attaches too deeply where the decidua is missing."
+},
+{
+"say": "It leads to placenta accreta spectrum: the placenta grows into the wall, accreta; deep into it, increta; or through it, percreta."
+}
+]
+},
+{
+"id": "q7a",
+"lines": [
+{
+"say": "So the correct answer is placenta accreta spectrum. Placenta accreta spectrum. An abnormally deep placenta, causing massive bleeding at delivery, and often needing a caesarean hysterectomy."
+},
+{
+"say": "Vasa previa is wrong, because it is about fetal vessels in the membranes. Its risks are low-lying placenta, IVF and twins, not caesarean scars."
+},
+{
+"say": "Placental abruption is wrong, because its main risks are hypertension, smoking, cocaine and trauma. None are given here."
+},
+{
+"say": "Cervical insufficiency is wrong, because it is linked to cervical surgery like cone biopsy, and past second trimester losses, not caesarean scars."
+},
+{
+"say": "Remember: placenta previa plus previous caesarean, think accreta. The risk rises with each caesarean: about 3 percent, 11 percent, and 40 percent, for 1, 2 and 3 caesareans."
+}
+]
+},
+{
+"id": "quiz",
+"lines": [
+{
+"say": "Now a quick quiz. Listen to the question, pause, think of the answer, then listen."
+},
+{
+"say": "Painless bright red bleeding, soft uterus, breech baby. Diagnosis?"
+},
+{
+"say": "Placenta previa. Placenta previa."
+},
+{
+"say": "Bleeding in late pregnancy, placental site unknown. First step?"
+},
+{
+"say": "Ultrasound. No digital vaginal exam."
+},
+{
+"say": "Painful dark bleeding, woody hard uterus, hypertensive smoker. Diagnosis?"
+},
+{
+"say": "Placental abruption. Abruption."
+},
+{
+"say": "Abruption, oozing from the drip site and gums. Most important test?"
+},
+{
+"say": "Coagulation profile with fibrinogen. It is D I C."
+},
+{
+"say": "Bleeding at membrane rupture, mother stable, fetal heart 70. Management?"
+},
+{
+"say": "Emergency caesarean section. It is vasa previa."
+},
+{
+"say": "Previous caesarean, sudden pain, head goes up, contractions stop. Diagnosis?"
+},
+{
+"say": "Uterine rupture. Uterine rupture."
+},
+{
+"say": "Placenta previa with 3 previous caesareans. Main risk?"
+},
+{
+"say": "Placenta accreta spectrum. Accreta."
+}
+]
+},
+{
+"id": "end",
+"lines": []
+}
+]
