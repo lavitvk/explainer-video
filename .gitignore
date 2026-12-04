@@ -14,3 +14,7 @@ par*.log
 parts.txt
 __pycache__/
 render.log
+# ttb-video: placeholder audio until voice lines are complete
+ttb-video/ph/
+ttb-video/lines/
+ttb-video/timeline.json
